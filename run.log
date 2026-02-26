@@ -1,0 +1,7 @@
+2026-02-26 16:50:28,205 - INFO - Job started.
+2026-02-26 16:50:28,209 - INFO - Config loaded + validated: seed=42, window=5, version=v1
+2026-02-26 16:50:28,267 - INFO - Dataset loaded successfully. Rows loaded: 10000
+2026-02-26 16:50:28,267 - INFO - Computing rolling mean on 'close'...
+2026-02-26 16:50:28,278 - INFO - Generating signals...
+2026-02-26 16:50:28,282 - INFO - Processing complete. Metrics summary calculated.
+2026-02-26 16:50:28,292 - INFO - Job ended successfully. Status: success
